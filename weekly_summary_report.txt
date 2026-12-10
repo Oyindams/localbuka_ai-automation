@@ -1,0 +1,26 @@
+
+LOCALBUKA WEEKLY CUSTOMER FEEDBACK SUMMARY (2026-12-10)
+
+
+1. OVERVIEW METRICS
+- Total Reviews Processed: 19
+- Positive: 4 (21%)
+- Negative: 6 (32%)
+- Neutral:  4 (21%)
+- High-Urgency Flags: 7
+
+2. TOP TOPICS MENTIONED
+- Food Quality: 8
+- Unknown: 5
+- App/Billing: 2
+- Delivery: 2
+- Other: 2
+
+3. TOP 3 RECURRING COMPLAINTS
+  1. Customers experienced severe food poisoning and stale or low-quality meals from multiple vendors.
+  2. Users reported billing and payment issues, including double-charging and orders refreshing unexpectedly at checkout.
+  3. Delivery and fulfillment processes faced challenges, including slow delivery speeds, incorrect item fulfillment, and riders struggling with navigation.
+
+4. SUGGESTED TEAM ACTION FOR THIS WEEK
+-> Establish an urgent quality assurance and merchant audit protocol for food safety and order accuracy, while scaling up customer support availability to handle billing disputes immediately.
+
