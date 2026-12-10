@@ -10,7 +10,6 @@ An automated Python + Gemini AI pipeline that reads customer restaurant reviews,
 - `weekly_summary.py` — Part 3 workflow that aggregates weekly metrics, extracts the top 3 recurring complaints and 1 suggested team action, saves `weekly_summary_report.txt`, and emails the report via Gmail.
 - `weekly_summary_report.txt` — Generated weekly summary report.
 - `screenshots/` — Visual evidence of workflow runs, edge-case handling, retry recovery, Gmail alerts, and scheduled trigger setup.
-- `REFLECTION.md` — Written answers to Part 4 reflection questions.
 
 * Setup & How to Run
 
